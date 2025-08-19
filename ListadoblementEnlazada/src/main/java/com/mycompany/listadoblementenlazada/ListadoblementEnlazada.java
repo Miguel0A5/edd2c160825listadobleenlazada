@@ -8,7 +8,7 @@ import java.util.*;
 
 /**
  *
- * @author migue
+ * @author migue rama tarea
  */
 public class ListadoblementEnlazada {
 
